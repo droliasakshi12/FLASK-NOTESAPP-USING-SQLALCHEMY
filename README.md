@@ -12,7 +12,7 @@ Flask-Notes-App is a beginner-friendly project that introduces you to web develo
 
 ## 🚀 Features
 
-✔ Add new notes
+✔ Add new notes </br>
 ✔ View all notes  
 ✔ Edit/update existing notes  
 ✔ Delete notes  
@@ -20,6 +20,16 @@ Flask-Notes-App is a beginner-friendly project that introduces you to web develo
 ✔ Built with Flask and Jinja2 templates
 
 ---
+<h1>🛒Requirement</h1>
+<b>Python version</b>
+<br>
+- Python(3.11.5)<br>
+</br>
+<b>IDE/Code Editor</b>
+<br>
+- VS Code
+</br>
+<br>
 
 ## 📦 Technologies Used
 
